@@ -1,0 +1,24 @@
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+ehthumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temp / backup HTML
+*_old*.html
+*_old-live.html
+*.tmp
+*.bak
